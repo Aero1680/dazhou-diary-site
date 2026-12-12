@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-12",
+ "weekday": "周六",
+ "lead": "特朗普称俄乌同意节日停火并换俘，中东袭击与报复交替，以色列新政府就职，多国调整外交安排。",
+ "generated_at": "2026-12-12T07:27:24",
+ "items": [
+  {
+   "slug": "f74075622f86",
+   "title": "特朗普称俄乌同意节日停火并换俘",
+   "continent": "europe",
+   "continent_name": "欧洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 17,
+   "summary": "特朗普称普京与泽连斯基同意年末节日临时停火并交换被俘人员。",
+   "why": "若落实，将是冲突以来少见的停火窗口，并涉及数千人返回。",
+   "next": "看双方官方是否确认停火细节，以及换俘人数与时间。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-12/story-f74075622f86.html"
+  },
+  {
+   "slug": "4b3d9303c844",
+   "title": "胡塞武装袭击利雅得致至少13人受伤，沙特联盟随后空袭也门",
+   "continent": "asia",
+   "continent_name": "亚洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 5,
+   "summary": "胡塞武装袭击利雅得致至少13人受伤，沙特联盟随后空袭也门。",
+   "why": "袭击直指沙特首都地标，地区紧张进一步升级。",
+   "next": "看双方是否发布新的袭击或拦截通报，以及塔伊兹战斗强度。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-12/story-4b3d9303c844.html"
+  },
+  {
+   "slug": "86ead9b61417",
+   "title": "以色列新政府就职，加沙民众反应谨慎",
+   "continent": "asia",
+   "continent_name": "亚洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 17,
+   "summary": "以色列议会选出新总理艾森科特，加沙民众谨慎观望。",
+   "why": "内塔尼亚胡转任反对党，美以、欧以关系进入新阶段。",
+   "next": "看欧盟外长会议对援助与定居者暴力的具体表述。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-12/story-86ead9b61417.html"
+  },
+  {
+   "slug": "f6f8460d0817",
+   "title": "俄乌相互袭击致多人死亡，各方表态不一",
+   "continent": "europe",
+   "continent_name": "欧洲",
+   "risk": "蓝",
+   "china": false,
+   "n_articles": 15,
+   "summary": "俄乌相互袭击造成多人死亡，各方表态分歧明显。",
+   "why": "袭击发生在停火消息前后，显示地面冲突仍在持续。",
+   "next": "看双方官方通报的伤亡数字，以及国际场合的声明频率。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-12/story-f6f8460d0817.html"
+  },
+  {
+   "slug": "ab4e4a3f9f3a",
+   "title": "土耳其外交部就联合国秘书长主持的塞浦路斯问题三方会晤答问",
+   "continent": "europe",
+   "continent_name": "欧洲",
+   "risk": "蓝",
+   "china": false,
+   "n_articles": 4,
+   "summary": "土耳其外交部就联合国秘书长主持的塞浦路斯问题三方会晤答问。",
+   "why": "土方公开表态有助于观察塞浦路斯问题的外交动向。",
+   "next": "看土耳其外交部答问编号是否更新，以及新的会晤表述。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-12/story-ab4e4a3f9f3a.html"
+  }
+ ],
+ "continents": [
+  {
+   "id": "asia",
+   "name": "亚洲",
+   "count": 10,
+   "note": "胡塞武装袭击利雅得，沙特联盟空袭也门。以色列新政府就职，加沙民众谨慎观望。巴基斯坦与英国举行首次双边政治对话，朝鲜发射弹道导弹。"
+  },
+  {
+   "id": "europe",
+   "name": "欧洲",
+   "count": 11,
+   "note": "特朗普称俄乌同意节日停火并换俘，但俄乌相互袭击仍在继续。土耳其外交部就塞浦路斯问题三方会晤答问。英国更新制裁名单并任命驻巴基斯坦高级专员。"
+  },
+  {
+   "id": "africa",
+   "name": "非洲",
+   "count": 8,
+   "note": "英国在安理会欢迎联合国中部非洲办事处支持选举，并就苏丹制裁表决解释投票。南非呼吁G20成员质疑其被排除美国峰会。中国向肯尼亚阐述2027年合作优先事项，IMF敦促塞内加尔批准预算。"
+  },
+  {
+   "id": "north_america",
+   "name": "北美洲",
+   "count": 8,
+   "note": "美媒称特朗普或年底前下令对古巴采取军事行动，并称美方向古巴领导人提出流亡选项。特朗普在迈阿密举办G20，以色列新总理寻求对欧关系重置。"
+  }
+ ],
+ "home": "https://aero1680.github.io/dazhou-diary-site/"
+}
