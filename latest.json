@@ -1,8 +1,8 @@
 {
- "date": "2026-12-14",
- "weekday": "周一",
- "lead": "俄乌同意节日停火，G20峰会前各方密集互动；加拿大与印度结束自贸谈判，南非被排除在峰会之外。",
- "generated_at": "2026-12-14T14:51:30",
+ "date": "2026-12-15",
+ "weekday": "周二",
+ "lead": "俄乌同意节日停火，G20峰会前外交互动升温；以色列批准设立调查委员会，英国就网络攻击制裁俄方单位。",
+ "generated_at": "2026-12-15T11:43:52",
  "items": [
   {
    "slug": "f74075622f86",
@@ -11,37 +11,24 @@
    "continent_name": "欧洲",
    "risk": "黄",
    "china": false,
-   "n_articles": 30,
+   "n_articles": 36,
    "summary": "特朗普称俄乌同意新年和东正教圣诞节期间停火，乌方表示支持。",
-   "why": "停火与换俘安排牵动战事走向，也影响G20峰会前的各方博弈。",
-   "next": "看俄乌每日停火通报、换俘是否落实及峰会涉乌表态。",
-   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-14/story-f74075622f86.html"
+   "why": "停火能否落实，关系战事节奏与G20峰会前的各方博弈。",
+   "next": "看俄乌每日停火通报、换俘是否进行、峰会涉乌表态。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-15/story-f74075622f86.html"
   },
   {
-   "slug": "2966245389f4",
-   "title": "加拿大与印度宣布结束自贸谈判并达成防务协议",
-   "continent": "north_america",
-   "continent_name": "北美洲",
-   "risk": "黄",
-   "china": false,
-   "n_articles": 5,
-   "summary": "加拿大与印度宣布结束自贸谈判，将削减或取消95%贸易关税，并达成防务协议。",
-   "why": "两国关系重置，贸易与防务同时推进，值得关注后续落实。",
-   "next": "看协议签署或生效程序，以及领导人会晤后的联合文件。",
-   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-14/story-2966245389f4.html"
-  },
-  {
-   "slug": "5b34a68f98c4",
-   "title": "南非呼吁G20成员质疑其被排除美国峰会",
-   "continent": "africa",
-   "continent_name": "非洲",
+   "slug": "c9abe4dff77a",
+   "title": "哥伦比亚宣布与古巴、尼加拉瓜断绝外交关系",
+   "continent": "south_america",
+   "continent_name": "南美洲",
    "risk": "蓝",
    "china": false,
-   "n_articles": 4,
-   "summary": "南非被美国排除在G20峰会之外，呼吁其他成员对此提出质疑。",
-   "why": "主办国排除成员的做法，考验G20内部协调与非洲代表性。",
-   "next": "看G20成员是否公开回应，以及非洲联盟和肯尼亚、尼日利亚的表态。",
-   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-14/story-5b34a68f98c4.html"
+   "n_articles": 32,
+   "summary": "哥伦比亚总统宣布与古巴、尼加拉瓜断绝外交关系。",
+   "why": "地区外交格局出现调整，古巴批评波哥大对美从属。",
+   "next": "看双方外交部后续声明，以及领事安排是否调整。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-15/story-c9abe4dff77a.html"
   },
   {
    "slug": "67b0887ba2ce",
@@ -50,11 +37,11 @@
    "continent_name": "亚洲",
    "risk": "蓝",
    "china": false,
-   "n_articles": 9,
+   "n_articles": 10,
    "summary": "以色列新内阁批准设立国家调查委员会，调查2023年10月7日袭击中的安全失误。",
-   "why": "此举逆转前任立场，调查范围可能触及多年决策，影响国内政治。",
+   "why": "此举逆转前任立场，调查范围或涉及袭击前数年决策。",
    "next": "看委员会组成与授权范围是否涵盖袭击前数年决策。",
-   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-14/story-67b0887ba2ce.html"
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-15/story-67b0887ba2ce.html"
   },
   {
    "slug": "229962438b01",
@@ -63,11 +50,24 @@
    "continent_name": "欧洲",
    "risk": "蓝",
    "china": false,
-   "n_articles": 10,
+   "n_articles": 5,
    "summary": "英国指俄对能源部门发动网络攻击，并制裁俄情报部门网络单位。",
-   "why": "网络攻击归因与制裁叠加，或影响G20峰会前俄与西方互动。",
+   "why": "这是首次已知的国家网络攻击指控，制裁时点在G20峰会前。",
    "next": "看欧盟制裁方案是否刊载、英方名单公告及俄方回应。",
-   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-14/story-229962438b01.html"
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-15/story-229962438b01.html"
+  },
+  {
+   "slug": "3d319d835c51",
+   "title": "特朗普称对部分G20领导人缺乏尊重，峰会聚焦乌克兰与AI",
+   "continent": "north_america",
+   "continent_name": "北美洲",
+   "risk": "蓝",
+   "china": false,
+   "n_articles": 37,
+   "summary": "特朗普在G20期间称对部分领导人“不喜欢”，峰会聚焦乌克兰与AI。",
+   "why": "领导人言论与乌克兰议题交织，影响峰会氛围与各方表态。",
+   "next": "看峰会闭幕声明及各方后续表态。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-15/story-3d319d835c51.html"
   }
  ],
  "continents": [
@@ -75,25 +75,37 @@
    "id": "asia",
    "name": "亚洲",
    "count": 9,
-   "note": "以色列新内阁批准设立调查委员会，加沙民众反应谨慎。伊朗革命卫队称两艘油轮在霍尔木兹海峡触雷，科威特谴责伊朗无人机和导弹袭击。八国外长发表联合声明，欧佩克+七国11月增产。"
+   "note": "以色列新内阁批准设立调查委员会。朝鲜拟修订核力量建设计划，将日本列为主要目标。伊朗称无美国不侵犯保证则不参与谈判，霍尔木兹海峡多艘油轮触雷起火。印度与美国达成临时贸易协议。"
   },
   {
    "id": "europe",
    "name": "欧洲",
    "count": 10,
-   "note": "俄乌同意节日停火，G20峰会前博弈升温。英国指俄对能源部门发动网络攻击并制裁间谍单位。乌方无人机袭击俄别尔哥罗德州致人受伤，普京称萨尔马特导弹系统投入战斗值班。"
+   "note": "俄乌同意节日停火，G20峰会前博弈升温。英国指俄对能源部门发动网络攻击并制裁间谍单位，欧盟外长批准第22轮对俄制裁。乌方抱怨导弹交付延迟，北约侦察机出现在加里宁格勒州上空。"
   },
   {
    "id": "africa",
    "name": "非洲",
-   "count": 9,
-   "note": "南非呼吁G20成员质疑其被排除在美国峰会之外。报告称尼日利亚过去一年冲突死亡超1.5万人。苏丹拦截针对喀土穆的无人机袭击，安理会一致延长对苏丹制裁。"
+   "count": 8,
+   "note": "苏丹防空系统拦截针对喀土穆的无人机袭击。联合国安理会一致延长对苏丹制裁两个月。西非国家经济共同体峰会聚焦与萨赫勒三国关系。报告称尼日利亚冲突死亡人数超1.5万。"
   },
   {
    "id": "north_america",
    "name": "北美洲",
-   "count": 9,
-   "note": "加拿大与印度宣布结束自贸谈判并达成防务协议。特朗普在迈阿密附近主办G20峰会，美方淡化特朗普与习近平会晤预期，万斯称全球化时代已结束。美媒称特朗普或年底前下令对古巴采取军事行动。"
+   "count": 6,
+   "note": "特朗普在G20期间称对部分领导人缺乏尊重，峰会聚焦乌克兰与AI。中日韩带着各自利益诉求出席。古特雷斯在联合国告别讲话中感叹冲突与分裂加剧。"
+  },
+  {
+   "id": "south_america",
+   "name": "南美洲",
+   "count": 1,
+   "note": "哥伦比亚宣布与古巴、尼加拉瓜断绝外交关系，古巴方面作出批评性回应。委内瑞拉代理总统宣布赦免1000多名与政治冲突有关人员。"
+  },
+  {
+   "id": "global",
+   "name": "全球/国际组织",
+   "count": 1,
+   "note": "联合国西撒哈拉全民投票特派团在安理会未续期授权后，撤出该地区全部剩余军事观察员。"
   }
  ],
  "home": "https://aero1680.github.io/dazhou-diary-site/"
