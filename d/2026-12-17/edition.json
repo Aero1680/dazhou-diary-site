@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-17",
+ "weekday": "周四",
+ "lead": "今日要闻聚焦联合国维和人员遇袭、俄乌换俘与节日停火、欧印自贸协定签署，以及安理会仍未就下任秘书长人选达成一致。",
+ "generated_at": "2026-12-17T06:32:46",
+ "items": [
+  {
+   "slug": "819fbce779a6",
+   "title": "以色列炮击叙南部联合国观察哨致4名维和人员死亡",
+   "continent": "asia",
+   "continent_name": "亚洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 13,
+   "summary": "以色列炮击叙利亚南部联合国观察哨，4名尼泊尔维和人员死亡，以方称系非故意击中。",
+   "why": "维和人员安全与联合国设施受保护问题再次受到关注，涉及以叙局势。",
+   "next": "关注以方调查进展的公开信息，以及联合国安理会或UNDOF的后续声明。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-17/story-819fbce779a6.html"
+  },
+  {
+   "slug": "4bd246c424ae",
+   "title": "俄乌在战事持续之际分两日交换千名战俘",
+   "continent": "europe",
+   "continent_name": "欧洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 44,
+   "summary": "俄乌在战事持续、和谈停滞之际，分两天交换上千名战俘。",
+   "why": "这是战事持续近五年来规模最大的一次换俘，显示双方仍有有限合作空间。",
+   "next": "关注双方及第三方是否公布换俘总人数，以及前线袭击报道是否持续。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-17/story-4bd246c424ae.html"
+  },
+  {
+   "slug": "13064f21cc98",
+   "title": "欧盟与印度签署覆盖约20亿人的自由贸易协定",
+   "continent": "asia",
+   "continent_name": "亚洲",
+   "risk": "蓝",
+   "china": false,
+   "n_articles": 10,
+   "summary": "欧盟与印度签署自由贸易协定，覆盖约20亿人，印度将逐步开放市场。",
+   "why": "协定涉及全球约四分之一GDP，将影响欧印贸易规则与市场准入。",
+   "next": "关注欧盟与印度官方发布的执行安排，以及双方媒体对协定内容的持续报道。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-17/story-13064f21cc98.html"
+  },
+  {
+   "slug": "f74075622f86",
+   "title": "俄乌同意特朗普斡旋的节日停火，G20峰会前博弈升温",
+   "continent": "europe",
+   "continent_name": "欧洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 9,
+   "summary": "特朗普宣布俄乌同意在新年和东正教圣诞节期间停火，各方在G20峰会前展开外交互动。",
+   "why": "节日停火与换俘安排是当前少有的缓和信号，但和谈仍停滞。",
+   "next": "关注俄国防部与乌方对停火执行情况的每日通报，以及G20峰会期间各方涉乌表态。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-17/story-f74075622f86.html"
+  },
+  {
+   "slug": "fafcac350167",
+   "title": "安理会第11次摸底投票仍未就下任联合国秘书长人选达成一致",
+   "continent": "north_america",
+   "continent_name": "北美洲",
+   "risk": "蓝",
+   "china": true,
+   "n_articles": 3,
+   "summary": "联合国安理会第11次摸底投票仍未就下任秘书长人选达成一致，现任秘书长两周后离任。",
+   "why": "常任理事国之间存在分歧，秘书长交接面临时间压力。",
+   "next": "关注安理会是否宣布新的投票安排，以及联合国方面是否就过渡安排作出说明。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-17/story-fafcac350167.html"
+  }
+ ],
+ "continents": [
+  {
+   "id": "asia",
+   "name": "亚洲",
+   "count": 10,
+   "note": "以色列炮击叙南部联合国观察哨致4名维和人员死亡。欧盟与印度签署覆盖约20亿人的自贸协定。朝鲜拟修订核力量建设计划，胡塞武装袭击沙特发电厂，霍尔木兹海峡多艘油轮触雷起火。"
+  },
+  {
+   "id": "europe",
+   "name": "欧洲",
+   "count": 10,
+   "note": "俄乌分两日交换上千名战俘，并同意节日停火。英国指责俄罗斯对能源部门发动网络攻击并实施制裁。泽连斯基称若俄停止战争他愿辞职。"
+  },
+  {
+   "id": "africa",
+   "name": "非洲",
+   "count": 7,
+   "note": "英国制裁推动南苏丹暴力与不稳定的个人，并发布利比亚制裁制度指引。卢旺达总统卡加梅回应欧盟制裁。吉布提附近海域油轮遇袭沉没，马里解救18名被绑架中国公民。"
+  },
+  {
+   "id": "north_america",
+   "name": "北美洲",
+   "count": 9,
+   "note": "安理会第11次摸底投票仍未就下任秘书长人选达成一致。G20迈阿密峰会发表《多拉尔宣言》，未提乌克兰，巴西拒绝签署。德国总理默茨在G20称欧盟正加大对俄施压。"
+  },
+  {
+   "id": "south_america",
+   "name": "南美洲",
+   "count": 4,
+   "note": "阿根廷众议院通过法案，加强对开发福克兰资源企业的制裁。俄罗斯称愿与阿根廷恢复核能对话。巴西与印度扩大双边贸易并庆祝建交80周年。乌拉圭就巴勒斯坦大使帖文提出斥责。"
+  }
+ ],
+ "home": "https://aero1680.github.io/dazhou-diary-site/"
+}
