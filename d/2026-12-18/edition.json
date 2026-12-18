@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-18",
+ "weekday": "周五",
+ "lead": "以色列炮击叙南部联合国观察哨致4名维和人员死亡；俄乌启动大规模战俘交换；欧盟与印度签署自贸协定；安理会仍未就下任秘书长人选达成一致。",
+ "generated_at": "2026-12-18T05:51:44",
+ "items": [
+  {
+   "slug": "819fbce779a6",
+   "title": "以色列炮击叙南部联合国观察哨致4名维和人员死亡",
+   "continent": "asia",
+   "continent_name": "亚洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 15,
+   "summary": "以色列炮击叙利亚南部联合国观察哨，致4名尼泊尔维和人员死亡，以方称系非故意击中。",
+   "why": "维和人员遇袭涉及联合国行动安全，也牵动叙南部局势与各方责任认定。",
+   "next": "关注以方调查进展的公开信息，以及联合国安理会或UNDOF的后续声明。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-18/story-819fbce779a6.html"
+  },
+  {
+   "slug": "fdfd45c77887",
+   "title": "俄乌在 Belarus 启动大规模战俘交换，计划释放3404人",
+   "continent": "europe",
+   "continent_name": "欧洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 42,
+   "summary": "俄乌在Belarus启动大规模战俘交换，计划释放3404人，首阶段各交换500人。",
+   "why": "这是持续近五年战争中预计规模最大的交换，但和谈仍停滞、袭击未停。",
+   "next": "关注双方或斡旋方公布的累计释放人数，以及交换现场医疗与转运安排。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-18/story-fdfd45c77887.html"
+  },
+  {
+   "slug": "13064f21cc98",
+   "title": "欧盟与印度签署覆盖约20亿人的自由贸易协定",
+   "continent": "asia",
+   "continent_name": "亚洲",
+   "risk": "蓝",
+   "china": false,
+   "n_articles": 10,
+   "summary": "欧盟与印度签署自由贸易协定，覆盖约20亿人，印度将逐步对欧盟商品开放市场。",
+   "why": "协定涉及全球约四分之一GDP，谈判自2007年开始，影响双方贸易与关税安排。",
+   "next": "关注欧盟与印度官方发布的执行安排，以及双方媒体对协定内容的持续报道。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-18/story-13064f21cc98.html"
+  },
+  {
+   "slug": "33710cad44be",
+   "title": "以色列与欧盟外长承诺修复紧张关系",
+   "continent": "asia",
+   "continent_name": "亚洲",
+   "risk": "蓝",
+   "china": false,
+   "n_articles": 4,
+   "summary": "以色列与欧盟外长承诺修复紧张关系，并讨论加沙战争和约旦河西岸定居者暴力问题。",
+   "why": "双方外长层面沟通恢复，涉及定居者暴力等争议议题，但尚未宣布具体政策变化。",
+   "next": "关注是否举行后续会晤，以及双方是否发布联合声明。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-18/story-33710cad44be.html"
+  },
+  {
+   "slug": "fafcac350167",
+   "title": "安理会第11次摸底投票仍未就下任联合国秘书长人选达成一致",
+   "continent": "north_america",
+   "continent_name": "北美洲",
+   "risk": "蓝",
+   "china": true,
+   "n_articles": 4,
+   "summary": "联合国安理会第11次摸底投票仍未就下任秘书长人选达成一致，现任秘书长两周后离任。",
+   "why": "五常存在分歧，离任时间临近，安理会面临防止出现真空的时间压力。",
+   "next": "关注安理会是否宣布新的投票安排，以及五常是否公开表态。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-18/story-fafcac350167.html"
+  }
+ ],
+ "continents": [
+  {
+   "id": "asia",
+   "name": "亚洲",
+   "count": 11,
+   "note": "以色列炮击叙南部联合国观察哨致4名维和人员死亡；欧盟与印度签署覆盖约20亿人的自贸协定；以色列与欧盟外长承诺修复关系。英国在安理会呼吁重振两国方案。"
+  },
+  {
+   "id": "europe",
+   "name": "欧洲",
+   "count": 9,
+   "note": "俄乌在Belarus启动大规模战俘交换，计划释放3404人；欧盟外长批准第22轮对俄制裁方案；欧盟因成瘾性设计对TikTok处以19.1亿欧元罚款。"
+  },
+  {
+   "id": "africa",
+   "name": "非洲",
+   "count": 8,
+   "note": "南非批评尼日利亚和肯尼亚在G20峰会上未予支持；吉布提附近海域油轮遇袭沉没，四人失踪；联合国维和负责人敦促南苏丹保障人道援助通行。"
+  },
+  {
+   "id": "north_america",
+   "name": "北美洲",
+   "count": 9,
+   "note": "安理会第11次摸底投票仍未就下任秘书长人选达成一致；特朗普下周将在佛罗里达接待以色列新总理；马杜罗以主权豁免为由请求撤销美国指控。"
+  },
+  {
+   "id": "south_america",
+   "name": "南美洲",
+   "count": 3,
+   "note": "俄罗斯称愿与阿根廷恢复核能对话；乌拉圭欢迎巴西与加拿大在南方共同市场外举行贸易谈判；阿根廷众议院通过法案加强对开发福克兰资源企业的制裁。"
+  }
+ ],
+ "home": "https://aero1680.github.io/dazhou-diary-site/"
+}
