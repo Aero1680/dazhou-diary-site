@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-19",
+ "weekday": "周六",
+ "lead": "以色列炮击叙南部联合国观察哨致4名维和人员死亡；美方对古巴施压加码；涉台表述引发多方交锋；安理会仍未就下任秘书长人选达成一致。",
+ "generated_at": "2026-12-19T05:43:09",
+ "items": [
+  {
+   "slug": "819fbce779a6",
+   "title": "以色列炮击叙南部联合国观察哨致4名维和人员死亡",
+   "continent": "asia",
+   "continent_name": "亚洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 16,
+   "summary": "以色列炮击叙利亚南部联合国观察哨，4名尼泊尔维和人员死亡，以方称系非故意击中。",
+   "why": "维和人员遇袭，牵动联合国维和行动安全与中东局势走向。",
+   "next": "关注以方调查进展，以及联合国安理会或UNDOF的后续声明。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-19/story-819fbce779a6.html"
+  },
+  {
+   "slug": "1f19fb8ae65d",
+   "title": "古巴称已更新应对空袭预案，美方施压与制裁同步加码",
+   "continent": "north_america",
+   "continent_name": "北美洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 6,
+   "summary": "美国对古巴施压与制裁加码，古巴称已更新应对空袭预案。",
+   "why": "美古紧张态势升级，关系地区稳定与制裁走向。",
+   "next": "关注美方是否追加制裁或军事部署，古巴是否发布新防御措施。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-19/story-1f19fb8ae65d.html"
+  },
+  {
+   "slug": "3a96fe094e83",
+   "title": "美方就涉台表述与中方说法出现分歧，日方涉台言论引发中日交锋",
+   "continent": "asia",
+   "continent_name": "亚洲",
+   "risk": "红",
+   "china": true,
+   "n_articles": 5,
+   "summary": "美方称中方引用特朗普涉台言论不准确，中日围绕涉台言论交锋。",
+   "why": "涉台表述分歧影响中美、中日关系与台海稳定。",
+   "next": "关注美国国务院是否再表态，中日官方是否继续相互回应。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-19/story-3a96fe094e83.html"
+  },
+  {
+   "slug": "fafcac350167",
+   "title": "安理会第11次未能就下任联合国秘书长人选达成一致",
+   "continent": "north_america",
+   "continent_name": "北美洲",
+   "risk": "蓝",
+   "china": true,
+   "n_articles": 11,
+   "summary": "安理会第11次未就下任联合国秘书长人选达成一致，年底前或先安排代理负责人。",
+   "why": "秘书长人选僵局关系联合国领导层平稳过渡。",
+   "next": "关注安理会是否发布正式决定，联合国是否公布过渡安排。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-19/story-fafcac350167.html"
+  },
+  {
+   "slug": "a31694954ee8",
+   "title": "R4外长会议与加沙联络小组会议在柏林同日举行",
+   "continent": "europe",
+   "continent_name": "欧洲",
+   "risk": "蓝",
+   "china": false,
+   "n_articles": 2,
+   "summary": "土耳其外交部称，R4外长会议与加沙联络小组会议同日在柏林举行。",
+   "why": "两场会晤聚焦地区事态与加沙问题，关系相关方协调。",
+   "next": "关注土耳其外交部是否发布后续联合文件，其他参与方是否同步声明。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-19/story-a31694954ee8.html"
+  }
+ ],
+ "continents": [
+  {
+   "id": "asia",
+   "name": "亚洲",
+   "count": 10,
+   "note": "以色列炮击叙南部联合国观察哨致4名维和人员死亡；涉台表述引发中美、中日交锋；胡塞武装袭击沙特发电厂，伊朗在霍尔木兹海峡袭击油轮。"
+  },
+  {
+   "id": "europe",
+   "name": "欧洲",
+   "count": 9,
+   "note": "R4外长会议与加沙联络小组会议在柏林同日举行；欧盟因成瘾性设计对TikTok处以19.1亿欧元罚款；乌军袭击顿涅茨克居民点及扎波罗热核电站培训中心。"
+  },
+  {
+   "id": "africa",
+   "name": "非洲",
+   "count": 6,
+   "note": "毛里求斯与英国就查戈斯群岛未来达成路线图；美非商业峰会宣布59亿美元交易与承诺；联合国维和负责人敦促南苏丹保障人道援助通行。"
+  },
+  {
+   "id": "north_america",
+   "name": "北美洲",
+   "count": 10,
+   "note": "古巴称已更新应对空袭预案，美方施压与制裁加码；安理会第11次未就下任秘书长人选达成一致；特朗普会见韩国领导人时威胁撤走驻韩美军。"
+  },
+  {
+   "id": "south_america",
+   "name": "南美洲",
+   "count": 3,
+   "note": "阿根廷议员撕毁英国国旗，英使馆回应；美国与阿根廷续签200亿美元货币互换协议；乌拉圭欢迎巴西与加拿大在南方共同市场外谈贸易协定。"
+  }
+ ],
+ "home": "https://aero1680.github.io/dazhou-diary-site/"
+}
