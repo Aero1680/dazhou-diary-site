@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-24",
+ "weekday": "周四",
+ "lead": "美中贸易休战延长六个月，俄乌圣诞停火生效，联合国任命代理秘书长，中东与非洲多地冲突持续。",
+ "generated_at": "2026-12-24T06:41:45",
+ "items": [
+  {
+   "slug": "6d22ed39a4fb",
+   "title": "特朗普会晤以色列新总理，称暂无立即对伊朗联合进攻计划",
+   "continent": "north_america",
+   "continent_name": "北美洲",
+   "risk": "蓝",
+   "china": false,
+   "n_articles": 22,
+   "summary": "特朗普与以色列新总理首次会晤，称暂无立即联合进攻伊朗计划。",
+   "why": "美以协调姿态影响中东局势走向，伊朗问题仍在外交渠道。",
+   "next": "关注美以官方后续表态，以及加沙、叙利亚议题磋商报道。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-24/story-6d22ed39a4fb.html"
+  },
+  {
+   "slug": "077e3a302d28",
+   "title": "联合国安理会推荐波拉德任代理秘书长，联大批准其宣誓就任",
+   "continent": "north_america",
+   "continent_name": "北美洲",
+   "risk": "黄",
+   "china": true,
+   "n_articles": 11,
+   "summary": "安理会推荐波拉德任代理秘书长，联大批准其宣誓就任。",
+   "why": "联合国领导层过渡安排落定，常任秘书长人选仍悬而未决。",
+   "next": "关注安理会常任秘书长人选磋商进展及联大继任程序安排。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-24/story-077e3a302d28.html"
+  },
+  {
+   "slug": "92430d1f898b",
+   "title": "胡塞武装称空袭萨那致10死，沙特称拦截三艘走私船",
+   "continent": "asia",
+   "continent_name": "亚洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 8,
+   "summary": "胡塞武装称空袭萨那致10死，沙特称拦截三艘走私船。",
+   "why": "也门冲突持续牵动红海航运与沙特能源设施安全。",
+   "next": "关注双方每日通报频率，以及沙特能源设施与港口受损情况。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-24/story-92430d1f898b.html"
+  },
+  {
+   "slug": "b2c6af96c787",
+   "title": "俄乌圣诞停火生效，停火前双方互有袭击",
+   "continent": "europe",
+   "continent_name": "欧洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 16,
+   "summary": "俄乌圣诞停火生效，停火前双方互有袭击。",
+   "why": "短暂停火为观察战场态势与后续谈判提供窗口。",
+   "next": "关注停火到期前后前线交火报道及双方官方执行情况表态。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-24/story-b2c6af96c787.html"
+  },
+  {
+   "slug": "b851bbaa2a37",
+   "title": "美中同意将贸易休战延长六个月至2027年7月10日",
+   "continent": "north_america",
+   "continent_name": "北美洲",
+   "risk": "红",
+   "china": true,
+   "n_articles": 7,
+   "summary": "美中同意将贸易休战延长六个月至2027年7月10日。",
+   "why": "两大经济体缓和贸易摩擦，关系芯片与稀土等关键供应链。",
+   "next": "关注美方芯片限制政策动向与中方稀土出口管制表态。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-24/story-b851bbaa2a37.html"
+  }
+ ],
+ "continents": [
+  {
+   "id": "asia",
+   "name": "亚洲",
+   "count": 9,
+   "note": "也门胡塞武装与沙特联军互袭，加沙袭击致七人死亡。伊朗在霍尔木兹海峡袭击至少八艘油轮。朝鲜对俄武器转运渠道萎缩，拉夫罗夫与阿拉伯外长认为加沙停火无进展。"
+  },
+  {
+   "id": "europe",
+   "name": "欧洲",
+   "count": 9,
+   "note": "俄乌圣诞停火生效，停火前双方互有袭击。SpaceX承认因乌军无人机使用限制星链服务。芬兰击落疑似无人机或导弹，乌克兰称首次成功使用国产弹道导弹。"
+  },
+  {
+   "id": "africa",
+   "name": "非洲",
+   "count": 8,
+   "note": "英国就安理会通过AUSSOM决议作解释性发言。约翰内斯堡因欠费切断尼日利亚外交机构水电。埃及外长称愿与俄罗斯就伊朗问题合作，苏丹冲突升级致38万人流离失所。"
+  },
+  {
+   "id": "north_america",
+   "name": "北美洲",
+   "count": 11,
+   "note": "特朗普会晤以色列新总理，称暂无立即对伊朗联合进攻计划。安理会推荐波拉德任代理秘书长，联大批准其宣誓就任。美中同意将贸易休战延长六个月至2027年7月10日。"
+  }
+ ],
+ "home": "https://aero1680.github.io/dazhou-diary-site/"
+}
