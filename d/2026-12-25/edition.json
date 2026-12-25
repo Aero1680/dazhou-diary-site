@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-25",
+ "weekday": "周五",
+ "lead": "俄乌圣诞停火大体维持但互指违约；美以称暂无立即对伊朗联合进攻计划；美中贸易休战延长；美古紧张升高。",
+ "generated_at": "2026-12-25T06:53:01",
+ "items": [
+  {
+   "slug": "b2c6af96c787",
+   "title": "俄乌圣诞停火开始，双方互指违约但均称大体维持",
+   "continent": "europe",
+   "continent_name": "欧洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 26,
+   "summary": "俄乌开始48小时圣诞停火，双方互指违约，但都称停火大体维持。",
+   "why": "这是三次节日停火中的第一次，可观察双方是否愿意维持有限缓和。",
+   "next": "看新年停火是否如期开始，以及双方对违约的措辞是否升级。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-25/story-b2c6af96c787.html"
+  },
+  {
+   "slug": "6d22ed39a4fb",
+   "title": "特朗普会晤以色列新总理，称暂无立即对伊朗联合进攻计划",
+   "continent": "north_america",
+   "continent_name": "北美洲",
+   "risk": "蓝",
+   "china": false,
+   "n_articles": 18,
+   "summary": "特朗普与以色列新总理首次会晤后表示，目前没有立即联合进攻伊朗的计划。",
+   "why": "美以公开表态暂缓对伊朗动武，中东局势短期降温信号值得关注。",
+   "next": "看美以后续官方表态，以及加沙、叙利亚议题的磋商报道。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-25/story-6d22ed39a4fb.html"
+  },
+  {
+   "slug": "50d3954eb49b",
+   "title": "特朗普称未来数周决定是否对古巴动武",
+   "continent": "north_america",
+   "continent_name": "北美洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 9,
+   "summary": "美古紧张关系升高，特朗普称未来数周决定是否对古巴动武。",
+   "why": "美方威胁升级与制裁叠加，古巴局势走向牵动地区稳定。",
+   "next": "看白宫与特朗普公开表态、美方军事部署报道及古巴回应措辞。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-25/story-50d3954eb49b.html"
+  },
+  {
+   "slug": "b851bbaa2a37",
+   "title": "美中同意将贸易休战延长六个月至2027年7月10日",
+   "continent": "north_america",
+   "continent_name": "北美洲",
+   "risk": "红",
+   "china": true,
+   "n_articles": 7,
+   "summary": "美中同意将贸易休战延长六个月，至2027年7月10日。",
+   "why": "两大经济体继续缓和贸易摩擦，关税与稀土安排影响全球供应链。",
+   "next": "看美方芯片限制政策动向，以及中方稀土出口管制表态。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-25/story-b851bbaa2a37.html"
+  },
+  {
+   "slug": "92430d1f898b",
+   "title": "胡塞武装称空袭萨那致10死，沙特称拦截三艘走私船",
+   "continent": "asia",
+   "continent_name": "亚洲",
+   "risk": "黄",
+   "china": false,
+   "n_articles": 7,
+   "summary": "胡塞武装称空袭萨那致10死，沙特称拦截三艘走私船，双方各执一词。",
+   "why": "也门冲突双方持续互袭，红海与沙特能源设施安全风险仍在。",
+   "next": "看联军与胡塞武装每日通报频率，以及沙特能源设施和港口是否报告新受损。",
+   "url": "https://aero1680.github.io/dazhou-diary-site/d/2026-12-25/story-92430d1f898b.html"
+  }
+ ],
+ "continents": [
+  {
+   "id": "asia",
+   "name": "亚洲",
+   "count": 9,
+   "note": "亚洲今日多点紧张：也门胡塞武装与沙特主导联军互袭并各执一词；巴基斯坦西北部葬礼遭自杀式爆炸袭击，至少27人死亡；伊朗在霍尔木兹海峡袭击至少八艘油轮，为美以战争爆发以来单日最高。"
+  },
+  {
+   "id": "europe",
+   "name": "欧洲",
+   "count": 9,
+   "note": "欧洲焦点是俄乌48小时圣诞停火，双方互指违约但称大体维持；普京称乌克兰领土问题解决需公投；SpaceX承认因乌军无人机使用而限制星链在乌服务。"
+  },
+  {
+   "id": "africa",
+   "name": "非洲",
+   "count": 8,
+   "note": "非洲方面，联合国安理会将非盟驻索马里部队授权延长一年；萨赫勒国家联盟谴责欧盟举措；哈夫塔尔宣布将利比亚国民军指挥权移交其子；中国驻阿尔及利亚大使称赞阿在萨赫勒安全稳定中的作用。"
+  },
+  {
+   "id": "north_america",
+   "name": "北美洲",
+   "count": 11,
+   "note": "北美今日三条主线：特朗普会晤以色列新总理称暂无立即对伊朗联合进攻计划；特朗普称未来数周决定是否对古巴动武；美中同意将贸易休战延长至2027年7月10日。联合国方面，波拉德宣誓就任代理秘书长，古特雷斯结束十年任期。"
+  },
+  {
+   "id": "global",
+   "name": "全球/国际组织",
+   "count": 1,
+   "note": "全球层面，报道关注联合国维和人员承担的风险，指出维和任务前十大贡献国均来自全球南方。"
+  }
+ ],
+ "home": "https://aero1680.github.io/dazhou-diary-site/"
+}
